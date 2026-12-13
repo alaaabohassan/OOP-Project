@@ -22,3 +22,10 @@ A Point of Sale (POS) Management System developed using C++ and Object-Oriented 
 
 ## Team Project
 Developed as a university team project.
+
+
+## Team Members
+1. Alaa Ahmed Abo Hassan
+2. Alzahraa Mohamed Abdelaziz
+3. Habiba Ragab Zaghloul
+4. Lamis Mohamed Naga
