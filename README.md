@@ -25,7 +25,7 @@ Developed as a university team project.
 
 
 ## Team Members
-1. Alaa Ahmed Abo Hassan
+1. A'laa Ahmed Abo Hassan
 2. Alzahraa Mohamed Abdelaziz
 3. Habiba Ragab Zaghloul
-4. Lamis Mohamed Naga
+4. Lamees Mohamed Naga
