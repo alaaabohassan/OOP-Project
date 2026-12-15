@@ -10,7 +10,6 @@ void clearInput() {
 }
 
 int main() {
-    // منتجات جاهزة للاختبار (عادي ومخصوم)
     Product p1("Milk", 40.0);
     Product p2("Bread", 15.0);
     DiscountedProduct p3("Coffee", 100.0, 20.0);
